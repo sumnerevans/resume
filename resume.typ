@@ -64,7 +64,7 @@
   if (date == datetime.today()) {
     "Present"
   } else {
-    datetime.display(date, "[month repr:long] [year]")
+    datetime.display(date, "[month repr:short] [year]")
   }
 }
 
@@ -110,11 +110,23 @@
 == #box(baseline: 3%, ti-briefcase-filled()) WORK EXPERIENCE
 
 #work-experience(
+  "Senior Forward Deployed Engineer",
+  "Can/Am Technologies",
+  "Highlands Ranch, CO",
+  datetime(year: 2026, month: 12, day: 01),
+  datetime.today(),
+)
+
+- Work on every part of the project including building prototypes, gathering
+  technical requirements, supporting vendor build-out efforts, and
+  implementation and delivery of the integration.
+
+#work-experience(
   "Senior Implementation Tech Lead",
   "Can/Am Technologies",
   "Highlands Ranch, CO",
   datetime(year: 2025, month: 04, day: 01),
-  datetime.today(),
+  datetime(year: 2026, month: 12, day: 01),
 )
 
 - Leading a team of forward-deployed engineers responsible for integrating
@@ -172,17 +184,17 @@
 - Designed a framework for importing users' chat history, and implemented it in
   multiple bridges.
 
-#work-experience(
-  "Adjunct Professor",
-  "Colorado School of Mines",
-  "Golden, CO",
-  datetime(year: 2018, month: 08, day: 01),
-  datetime(year: 2024, month: 12, day: 01),
-)
-
-- Taught junior, senior, and graduate level courses in Computer Science
-  including Algorithms, Programming Languages, Computer Organization, and
-  Advanced Computer Architecture.
+// #work-experience(
+//   "Adjunct Professor",
+//   "Colorado School of Mines",
+//   "Golden, CO",
+//   datetime(year: 2018, month: 08, day: 01),
+//   datetime(year: 2024, month: 12, day: 01),
+// )
+//
+// - Taught junior, senior, and graduate level courses in Computer Science
+//   including Algorithms, Programming Languages, Computer Organization, and
+//   Advanced Computer Architecture.
 
 #work-experience(
   "Software Engineer",
