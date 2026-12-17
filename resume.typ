@@ -129,7 +129,7 @@
   datetime(year: 2026, month: 12, day: 01),
 )
 
-- Leading a team of forward-deployed engineers responsible for integrating
+- Leading a team of implementation engineers responsible for integrating
   with third-party systems.
 - Formalising a per-project _Integrations Lead_ role definition for the person
   responsible for overseeing technical delivery of the business solution to
